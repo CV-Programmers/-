@@ -66,7 +66,7 @@
 
 4. **执行签到**
 
-   GitHub Actions 会在每天 16:00 (UTC) 自动执行签到任务。你也可以手动触发：
+   GitHub Actions 会在每天 17:05 (UTC)（北京时间次日 01:05）自动执行签到任务。你也可以手动触发：
 
    - 进入 `Actions` 标签页
    - 选择 `attendance` 工作流
@@ -76,7 +76,7 @@
 #### 工作流说明
 
 - **attendance** (`.github/workflows/schedule.yml`)
-  - 自动签到工作流，每天 16:00 (UTC) 定时执行
+  - 自动签到工作流，每天 17:05 (UTC)（北京时间次日 01:05）定时执行
   - 支持手动触发和通过 `workflow_call` 被其他工作流调用
   - 定时执行时会自动调用 `liskin/gh-workflow-keepalive@v1` 防止仓库长期无活动导致 GitHub Actions 被自动停用
 
